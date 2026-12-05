@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Account standing · Brief</title>
+<meta name="description" content="One-page brief by Shri Nagarajan: making reserves and payout holds understandable and fixable for the businesses they affect.">
+<style>
+:root{--bg:#fff;--text:#2c333a;--strong:#141a20;--muted:#5d6975;--line:#e4e8eb;--accent:#0b5f70;--soft:#f4f6f7}
+@media (prefers-color-scheme:dark){:root{--bg:#14181c;--text:#d6dbe0;--strong:#f4f6f8;--muted:#a1aab3;--line:#2a3037;--accent:#5fb7c8;--soft:#0e1114}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--soft);color:var(--text);font:15.5px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+.page{max-width:740px;margin:32px auto;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:40px 48px}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:20px}
+h1{font-size:26px;line-height:1.2;color:var(--strong);margin:0 0 4px;letter-spacing:-.01em}
+.meta{color:var(--muted);font-size:13.5px}
+.btn{display:inline-block;font-weight:600;font-size:14px;color:#fff;background:var(--accent);border-radius:8px;padding:9px 16px;text-decoration:none;white-space:nowrap}
+a{color:var(--accent)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h2{font-size:14px;color:var(--strong);margin:22px 0 6px;font-weight:700}
+p{margin:0 0 10px}
+.lead{font-size:17px;color:var(--strong)}
+ul,ol{margin:0 0 10px;padding-left:20px}li{margin-bottom:5px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:6px 0 12px}
+.nums div{border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.nums b{display:block;font-size:20px;color:var(--strong)}
+.nums span{font-size:13px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:24px;padding-top:12px;color:var(--muted);font-size:13px}
+@media (max-width:640px){.page{margin:0;border:0;border-radius:0;padding:24px 18px}h1{font-size:22px}.nums{grid-template-columns:1fr}}
+@media print{body{background:#fff}.page{margin:0;border:0;padding:0}.btn{display:none}}
+</style>
+</head>
+<body>
+<main class="page">
+  <header>
+    <div>
+      <h1>Account standing</h1>
+      <div class="meta">One-page brief · Shri Nagarajan · December 2026</div>
+    </div>
+    <a class="btn" href="index.html">Open the prototype</a>
+  </header>
+  <p class="lead">When a risk team holds a business's money, the decision is usually right and the experience is usually poor. The business gets an email, a percentage and a date. It can't see why, what it costs, or what would change it, so it contacts support, appeals blind or leaves. I think the explanation and the way out should be part of the product.</p>
+
+  <h2>What I built</h2>
+  <p>One case, seen from both sides: a UK bike maker whose pre-orders jump sevenfold after a video goes round.</p>
+  <ul>
+    <li><b>The business</b> sees what's held, the three reasons in plain numbers (including what counted in its favour), what it does to cash over 12 weeks, and three ways to reduce it. Uploaded evidence is checked on the spot, so a stale bank statement is caught in seconds.</li>
+    <li><b>The analyst</b> sees the signals behind the decision, compares options against stressed loss, and sends an AI-drafted notice only after it passes policy checks.</li>
+    <li><b>Delivery-linked release</b> is the new idea: held money comes back order by order as tracking confirms delivery, so the reserve follows the real exposure.</li>
+  </ul>
+  <p>I spent most of my time on the edge cases. A financial crime review can't explain itself, so the AI's first draft for that case leaks a sanctions match and the check blocks it as tipping off. A business can flag a payroll or tax payment it can't make. And a UK and Ireland switch changes the rules: the UK replaced Article 22 of the GDPR in February 2026, Ireland didn't.</p>
+
+  <h2>Try this</h2>
+  <p>Use the bar at the top to switch between the business and Risk Ops views and between the three scenarios. Send evidence as the business and watch it land in the analyst's case.</p>
+
+  <h2>How I'd know it's working</h2>
+  <p>Held funds as a multiple of stressed exposure, moving towards 1.0 without losses going up. Underneath: time to resolve, support contacts per hold, churn after a hold, and how often appeals overturn the decision.</p>
+
+  <h2>What I don't know yet</h2>
+  <p>How much tracking coverage is enough to release against, whether "delivered" changes dispute behaviour, and how much can be explained before it helps bad actors. I'd want legal and risk views on all three.</p>
+<h2>About me</h2><p>I work in payments product, mostly on the merchant side: authorisation, chargebacks, fraud and how people pay. Before that I worked on AML transaction monitoring and cross-border payments. I build prototypes like this in my own time, because building something is the quickest way I know to find out whether an idea holds up.</p>
+  <footer>Independent concept, not affiliated with Stripe. Every business, person and number is invented. Regulatory notes are my reading and would need checking with legal. Code: <a href="https://github.com/Shrikanth-Nagarajan/risk-account-standing">github.com/Shrikanth-Nagarajan/risk-account-standing</a></footer>
+</main>
+</body>
+</html>
